@@ -64,7 +64,7 @@
   },
   "main": "dist/index.js",
   "module": "dist/index.js",
-  "types": "index.d.ts",
+  "types": "dist/index.d.ts",
   "typesVersions": {
     "*": {
       "*": [
